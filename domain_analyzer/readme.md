@@ -150,6 +150,12 @@ isolated-ss2022.service
 - دسترسی root برای گزینه‌های ۲ و ۴
 - ابزارهای سیستمی: `curl`, `openssl`, `ip`
 
+
+```
+apt update
+apt install -y python3 python3-pip python3-venv openssl net-tools curl unzip sudo
+```
+
 ---
 
 ## نصب و اجرا
